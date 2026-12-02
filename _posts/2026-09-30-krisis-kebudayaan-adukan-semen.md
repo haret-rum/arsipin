@@ -29,7 +29,7 @@ Namun ada baiknya kita berprasangka baik pada al-’Alim: seorang kritikus sastr
 
 Kita tak perlu menunggu jawaban lama. Seujung jari kita masuk teks, kita telah disambut prolog teks al-Alim yang bilang bahwa: yang lebih penting, namun bukan satu-satunya, dari *tsaqāfah* adalah posisinya dalam kenyataan sebenarnya. Refleksi kita terhadap *tsaqāfah*, bahkan definisi dan konsepsinya, memiliki posisi yang sebenarnya didasari kelas. Sekalipun posisi itu adalah moderat. Atau kata Farah Anton: ulama moderat. 
 
-Namun itu bukan satu-satunya yang penting. Pembuka al-Alim lewat cuplikan novel Anton juga menempatkan *tsaqofah*, selain wataknya yang memiliki kelas, pada ‘tempat yang tinggi’ sebagai ‘teknologi’ yang canggih, sebagaimana kata orang soal seni: cerminan realita lewat alegori dan kemampuan imajinasinya yang melampaui realitas itu sendiri. 
+Namun itu bukan satu-satunya yang penting. Pembuka al-Alim lewat cuplikan novel Anton juga menempatkan *tsaqāfah*, selain wataknya yang memiliki kelas, pada ‘tempat yang tinggi’ sebagai ‘teknologi’ yang canggih, sebagaimana kata orang soal seni: cerminan realita lewat alegori dan kemampuan imajinasinya yang melampaui realitas itu sendiri. 
 
 Pembaca boleh merasa atau menyatakan asing pada paragraf-paragraf di mana ia menyebut Jabiri, Adonis, ataupun Laroui ketika kita sedang duduk-duduk membahas *tsaqāfah*. Anda bisa menudingkan pertanyaan seperti: *mutsaqqaf* atau *mufakkir*? Begitupun saya. Tapi saya juga menudingkan pertanyaan: apakah kebudayaan dan pemikiran bisa saling dipisahkan? apakah kebudayaan itu non/a-pikiran sehingga berbudaya itu bukan berpikir?   
 
