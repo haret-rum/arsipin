@@ -20,7 +20,7 @@ header:
   og_image: /assets/images/posts/Sengkarut%20Banjir%20Rob%20di%20Pesisir%20Demak-1796659128581.png
 ---
 
-Tulisan ini diedit oleh tim Redaksi Bedug Media dan dipublikasikan [di Bedug.net](https://bedug.net/posts/sengkarut-banjir-rob-di-pesisir-demak) pada 6 Desember 2026. Dipublikasikan ulang di sini dengan seizin penulis.
+*Tulisan ini diedit oleh tim Redaksi Bedug Media dan dipublikasikan [di Bedug.net](https://bedug.net/posts/sengkarut-banjir-rob-di-pesisir-demak) pada 6 Desember 2026. Dipublikasikan ulang di sini dengan seizin penulis.*
 
 Aneh rasanya setiap kali berjumpa dengan desiran ombak, birunya air laut dan semilir anginnya. Namun, keanehan yang saya maksud bukanlah suatu hal yang negatif, tetapi lebih kepada kesan yang susah saya lupakan sekaligus menghadirkan perasaan bebas. Begitulah suasana pesisir yang sangat menenangkan. Selain menawarkan keindahan alam, laut juga menjadi sumber penghidupan bagi masyarakat pesisir. Karena itu, tidak mengherankan apabila wilayah pesisir dijadikan hunian padat penduduk. Sayangnya, manfaat laut dan pesisirnya yang sangat banyak acapkali tidak dihiraukan oleh kita sebagai manusia, sehingga terjadi banyak bencana.
 
