@@ -3,7 +3,7 @@ title: Hubungan Posisi Kelas dengan Kesadaran Kelas
 date: 2026-12-10
 description: Kesadaran kelas dipicu oleh posisi sosial aktual yang ditempati oleh seseorang berdasarkan kondisi-kondisi materiil daripada seseorang tersebut. Hal ini sesuai dengan pernyataan Marx di Das Kapital
 author: Segara Alam
-toc: false
+toc:
 layout: single
 classes: wide
 categories: esai
