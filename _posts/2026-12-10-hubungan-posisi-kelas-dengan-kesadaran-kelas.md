@@ -15,7 +15,7 @@ tags:
 header:
   image: /assets/images/posts/2026-12-10-hubungan-posisi-kelas-dengan-kesadaran-kelas-1796900311458.png
   teaser: /assets/images/posts/2026-12-10-hubungan-posisi-kelas-dengan-kesadaran-kelas-1796900311458.png
-  caption: "Pengrajin sepatu di Inggris."
+  caption: ""
   og_image: /assets/images/posts/2026-12-10-hubungan-posisi-kelas-dengan-kesadaran-kelas-1796900311458.png
 ---
 
